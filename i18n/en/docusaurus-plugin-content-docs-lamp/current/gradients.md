@@ -159,7 +159,7 @@ $$
 By identification (valid for any $(\mathrm dA,\mathrm dB)$): (Riesz)
 
 $$
-\boxed{\ \nabla_A L =  G @ B^\top,   \nabla_B L\ = A^\top @ G} \qquad\text{où } G=\nabla_Y L\big|_{Y=A@B}
+\boxed{\ \nabla_A L =  G @ B^\top,   \nabla_B L\ = A^\top @ G} \qquad\text{where } G=\nabla_Y L\big|_{Y=A@B}
 $$
 
 

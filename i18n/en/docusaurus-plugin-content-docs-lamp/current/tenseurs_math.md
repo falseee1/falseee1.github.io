@@ -95,7 +95,7 @@ $$
 $$
 
 $$
-\text{où } * \text{ denotes the element-wise product (Hadamard)}
+\text{where } * \text{ denotes the element-wise product (Hadamard)}
 $$
 
 Here is a more avanced example:

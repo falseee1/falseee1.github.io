@@ -5,11 +5,11 @@ sidebar_position: 5
 
 We were able to implement the basic operations ! Well done:)
 ## Intro 
-The basis of this project is to accurately represent the model's computational operations in a graph so that the various parameter gradients can be calculated according to the loss function. We will return to this concept later.For now, we just need to create a graph that represents our model. 
+The basis of this project is to accurately represent the model's computational operations in a graph so that the various parameter gradients can be calculated. We will return to this concept later. For now, we just need to create a graph that represents our model. 
 
 [Full implementation of the graph](https://github.com/Hykrow/engine_rs/tree/main/src/trace)
 
-## Exemple
+## Example
 To begin with, let's assume that we want to calculate, for $$X, W, b \in \mathcal{T}$$
 
 $$
@@ -72,7 +72,7 @@ pub struct Node{
 
 ```
 
-### Fonctions helper
+### Helper functions
 
 We can introduce a few helper functions to make `Trace` easier to use:
 ```rust
@@ -107,7 +107,7 @@ impl Trace{
     }
 } 
 ```
-## Ordre topologique
+## Topological order
 
 Since the graph is a DAG, it can be equipped with a topological order. 
 In the previous example:
