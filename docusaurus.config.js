@@ -5,12 +5,12 @@ import rehypeKatex from 'rehype-katex';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Noam — Blog & Projets',
-  url: 'https://hykrow.github.io',
+  url: 'https://falseee1.github.io',
   baseUrl: '/',
   favicon: 'img/favicon.ico',
 
-  organizationName: 'hykrow',
-  projectName: 'hykrow.github.io',
+  organizationName: 'falseee1',
+  projectName: 'falseee1.github.io',
   deploymentBranch: 'gh-pages',
 
   i18n: { defaultLocale: 'fr', locales: ['fr', 'en'] },

@@ -13,8 +13,8 @@ npm run serve
 ```
 
 ## GitHub Pages
-Configure le repo **hykrow/hykrow.github.io** → Settings → Pages → Source = `gh-pages`.
+Configure le repo **falseee1/falseee1.github.io** → Settings → Pages → Source = `gh-pages`.
 Puis :
 ```bash
-GIT_USER=hykrow npm run deploy
+GIT_USER=falseee1 npm run deploy
 ```
